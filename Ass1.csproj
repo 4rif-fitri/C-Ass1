@@ -64,12 +64,6 @@
     <Compile Include="FormCheckOut.Designer.cs">
       <DependentUpon>FormCheckOut.cs</DependentUpon>
     </Compile>
-    <Compile Include="Last.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="Last.Designer.cs">
-      <DependentUpon>Last.cs</DependentUpon>
-    </Compile>
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
     <EmbeddedResource Include="cafe.resx">
@@ -80,9 +74,6 @@
     </EmbeddedResource>
     <EmbeddedResource Include="FormCheckOut.resx">
       <DependentUpon>FormCheckOut.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="Last.resx">
-      <DependentUpon>Last.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Properties\Resources.resx">
       <Generator>ResXFileCodeGenerator</Generator>

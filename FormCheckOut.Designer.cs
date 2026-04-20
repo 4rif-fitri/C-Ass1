@@ -174,6 +174,12 @@
             // checkedListBoxLeft
             // 
             this.checkedListBoxLeft.FormattingEnabled = true;
+            this.checkedListBoxLeft.Items.AddRange(new object[] {
+            "Cucur Udang (Small)",
+            "Cucur Udang (Large)",
+            "Cucur Bawang & Bilis",
+            "Cucur Labu",
+            "Cucur Manis"});
             this.checkedListBoxLeft.Location = new System.Drawing.Point(7, 123);
             this.checkedListBoxLeft.Name = "checkedListBoxLeft";
             this.checkedListBoxLeft.Size = new System.Drawing.Size(234, 256);
@@ -187,6 +193,7 @@
             this.btnNext.TabIndex = 14;
             this.btnNext.Text = "Next";
             this.btnNext.UseVisualStyleBackColor = true;
+            this.btnNext.Click += new System.EventHandler(this.btnNext_Click_1);
             // 
             // btnBack
             // 
@@ -196,6 +203,7 @@
             this.btnBack.TabIndex = 13;
             this.btnBack.Text = "Previous";
             this.btnBack.UseVisualStyleBackColor = true;
+            this.btnBack.Click += new System.EventHandler(this.btnBack_Click_1);
             // 
             // gbPayment
             // 

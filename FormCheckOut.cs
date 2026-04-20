@@ -28,26 +28,10 @@ namespace Ass1
                 listBoxOrder.Items.Add(l);
             }
 
-            foreach (var l in list)
-            {
-                checkedListBoxLeft.Items.Add(l);
-            }
-        }
-
-        private void btnBack_Click(object sender, EventArgs e)
-        {
-            this.Hide();
-            previousForm.Show();
-        }
-
-        private void btnNext_Click(object sender, EventArgs e)
-        {
-            foreach(RadioButton rc in gbPayment.Controls){
-                if (rc.Checked){
-                    
-                    break;
-                }
-            }
+            //foreach (var l in list)
+            //{
+            //    checkedListBoxLeft.Items.Add(l);
+            //}
         }
 
         private void btnRight_Click(object sender, EventArgs e)
@@ -65,6 +49,25 @@ namespace Ass1
                 checkedListBoxLeft.Items.Add(item);
                 checkedListBoxRight.Items.Remove(item);
             }
+        }
+
+        private void btnNext_Click_1(object sender, EventArgs e)
+        {
+            foreach (RadioButton rc in gbPayment.Controls)
+            {
+                if (rc.Checked)
+                {
+                    MessageBox.Show($"Awak Pilih {rc.Text}");
+                    return;
+                }
+            }
+            MessageBox.Show("Upss Sila Pilih Payment Mode");
+        }
+
+        private void btnBack_Click_1(object sender, EventArgs e)
+        {
+            this.Hide();
+            previousForm.Show();
         }
     }
 }

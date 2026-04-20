@@ -15,6 +15,7 @@ namespace Ass1
         public cafe()
         {
             InitializeComponent();
+            inpPass.PasswordChar = '*';
             picBoxImg.Image = imgListCafe.Images[0];
         }
 
